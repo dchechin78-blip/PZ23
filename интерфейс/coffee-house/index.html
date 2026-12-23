@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House — Меню</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <div class="logo">
+        <span class="logo__icon">☕</span>
+        <span class="logo__text">Coffee House</span>
+      </div>
+      <button class="cart-btn" id="cartBtn">
+        🛒 Корзина
+        <span class="cart-btn__count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="title">Наше меню</h1>
+    <p class="subtitle">Свежий кофе и десерты каждый день</p>
+
+    <div class="filters" id="filters">
+      <button class="filter is-active" data-category="all">Все</button>
+      <button class="filter" data-category="coffee">Кофе</button>
+      <button class="filter" data-category="tea">Чай</button>
+      <button class="filter" data-category="dessert">Десерты</button>
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content">
+      <div class="modal__header">
+        <h2>Корзина</h2>
+        <button class="modal__close" id="modalClose" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal__body" id="cartBody"></div>
+      <div class="modal__footer">
+        <div class="modal__row">
+          <span class="modal__label">Итого</span>
+          <span class="modal__total" id="cartTotal">0 ₽</span>
+        </div>
+        <button class="btn btn--primary" id="checkoutBtn">Оформить заказ</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
